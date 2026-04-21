@@ -1,0 +1,43 @@
+.paper {
+    padding: 100px 100px
+}
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(backg.jpg);
+
+}
+.paper {
+    position: absolute;
+    background-image: url('bg.jpg');
+    background-size: 700px;
+    background-position: center center;
+    padding: 70px 300px;
+    transform: rotateZ('-5deg');
+    box-shadow: 1px 15px 20px 0px rgba(0, 0, 0, 0.5);
+
+}
+
+.paper.image{
+    padding: 30px;
+}
+
+.paper.image p{
+    font-size: 30px;
+    text-align: center;
+}
+
+img {
+    max-height: 300px;
+    width: 150px;
+    user-select: none;
+    display: block;
+    margin: 0 auto;
+}
+
+p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 50px;
+}
